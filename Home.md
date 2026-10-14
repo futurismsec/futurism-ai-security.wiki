@@ -14,7 +14,7 @@ A backup is your best way out. But only if it actually works.
 - [ ] **Know your recovery time:** How long until critical systems are back? Write it down.
 - [ ] **Restrict backup access:** Use separate credentials and MFA for backup systems.
 - [ ] **Have an incident response plan:** Everyone should know who does what in the first hour.
-<img width="1080" height="1080" alt="What is Ransomware  (1080-1080) – 2" src="https://github.com/user-attachments/assets/7c048232-a70f-4cee-86ec-91b9ab8a49af" />
+<img width="500" height="500" alt="What is Ransomware  (1080-1080) – 2" src="https://github.com/user-attachments/assets/7c048232-a70f-4cee-86ec-91b9ab8a49af" />
 
 ## Key takeaway
 
